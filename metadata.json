@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Perfector",
+  "description": "An AI-powered application to refine and enhance your prompts for various AI models. Input a basic idea, select a target model type (Image, Text, or Code), and receive multiple detailed and optimized prompt variations.",
+  "requestFramePermissions": []
+}
